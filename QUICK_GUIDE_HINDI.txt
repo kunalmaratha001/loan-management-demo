@@ -1,0 +1,123 @@
+LOAN MANAGEMENT SYSTEM — MOBILE GITHUB + STREAMLIT DEPLOY GUIDE
+==============================================================
+
+DEMO LOGIN
+----------
+Username: admin
+Password: admin123
+
+A) ZIP KO MOBILE ME EXTRACT KARNA
+---------------------------------
+1. Download ki hui loan_management_demo.zip file open karo.
+2. Mobile File Manager me Extract/Unzip karo.
+3. Extracted folder me ye files milengi:
+   - app.py
+   - requirements.txt
+   - README.md
+   - .gitignore
+   - .streamlit/config.toml
+
+NOTE:
+Kuch mobile File Managers hidden ".streamlit" folder nahi dikhate.
+GitHub par upload karte samay Desktop Site on kar lena.
+
+B) MOBILE SE GITHUB REPOSITORY BANANA
+-------------------------------------
+1. Chrome me github.com open karo aur login karo.
+2. Chrome ke 3 dots se "Desktop site" ON kar lo.
+3. Upar + icon / New repository par click karo.
+4. Repository name rakho:
+   loan-management-demo
+5. Public select karo, taki Streamlit deployment easy rahe.
+6. "Add a README" ko OFF rakho, kyunki project me README already hai.
+7. Create repository par click karo.
+
+C) PROJECT FILES GITHUB PAR UPLOAD KARNA
+----------------------------------------
+Method 1 — File by file:
+1. Repository me "Add file" > "Upload files" kholo.
+2. app.py, requirements.txt, README.md, .gitignore select karo.
+3. "Commit changes" dabao.
+
+.streamlit/config.toml upload:
+1. "Add file" > "Create new file" kholo.
+2. File name me exact type karo:
+   .streamlit/config.toml
+3. Extracted config.toml ka content paste karo.
+4. Commit changes karo.
+
+IMPORTANT:
+- requirements.txt ka naam exact hona chahiye.
+- Main file ka naam app.py hi rakho.
+- app.py ko kisi extra folder ke andar mat rakho.
+- ZIP file ko seedha repository me upload mat karo; extracted files upload karo.
+
+D) STREAMLIT COMMUNITY CLOUD PAR DEPLOY
+---------------------------------------
+1. Browser me share.streamlit.io open karo.
+2. GitHub se login/connect karo.
+3. "Create app" ya "Deploy an app" select karo.
+4. Repository select karo:
+   your-username/loan-management-demo
+5. Branch:
+   main
+6. Main file path:
+   app.py
+7. Python version me 3.11 select karo (Advanced settings me).
+8. Deploy button dabao.
+
+E) APP USE KARNA
+----------------
+1. Login:
+   admin / admin123
+2. Add Loan:
+   - New customer ya Existing customer choose karo.
+   - Existing customer ko second/third loan de sakte ho.
+3. Customer Status:
+   - Sabhi customers list me dikhenge.
+   - Name ya mobile number se search karo.
+   - Customer open karke uske sab loans dekho.
+4. Payment Entry:
+   - Name/mobile search karo.
+   - Customer select karo.
+   - Har active loan ke alag card me payment jama karo.
+5. WhatsApp:
+   - WhatsApp button click karo.
+   - Mobile me WhatsApp app/message khulega.
+   - Message check/edit karke Send dabao.
+6. Reports:
+   - Date select karo.
+   - CSV download karo.
+
+F) DEMO DATA KE BARE ME
+-----------------------
+Abhi database nahi laga hai.
+Data Streamlit Session State me hai, isliye app restart hone par reset ho sakta hai.
+Ye demo dikhane ke liye theek hai.
+Permanent data ke liye agle version me Supabase PostgreSQL add karenge.
+
+G) CODE UPDATE KARNA
+--------------------
+1. GitHub repository me app.py open karo.
+2. Pencil/Edit icon dabao.
+3. Code change karo.
+4. "Commit changes" karo.
+5. Streamlit app normally automatic redeploy ho jayegi.
+
+H) COMMON ERRORS
+----------------
+1. ModuleNotFoundError:
+   requirements.txt check karo.
+
+2. Main file not found:
+   Main file path app.py rakho.
+
+3. App blank/error:
+   Streamlit app me "Manage app" > Logs dekho.
+
+4. .streamlit folder upload nahi ho raha:
+   GitHub me Create new file karke path type karo:
+   .streamlit/config.toml
+
+5. Mobile par GitHub options nahi dikh rahe:
+   Chrome Desktop site ON karo.
